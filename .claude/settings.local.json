@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "mcp__sequential-thinking__sequentialthinking",
+      "WebSearch",
+      "Bash(git init)",
+      "Bash(git add .)",
+      "Bash(git config --global --add safe.directory 'F:/The kadang/code_project/claude/posting_challange')"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}

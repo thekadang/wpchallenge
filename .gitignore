@@ -1,0 +1,275 @@
+# ===========================
+# 환경 설정 및 민감 정보
+# ===========================
+
+# 환경 변수 파일
+.env
+.env.local
+.env.production
+.env.development
+.env.test
+
+# 설정 파일 (민감 정보 포함 가능)
+# includes/config.php - 템플릿 파일로 포함, 실제 설정은 서버에서 수정
+# includes/database.php - 코드 파일이므로 포함
+config/config.local.php
+config/database.local.php
+settings.local.php
+
+# API 키 및 자격 증명
+*.key
+*.pem
+*.cert
+credentials.json
+secrets.json
+
+# ===========================
+# 데이터베이스 및 백업
+# ===========================
+
+# 데이터베이스 백업
+# *.sql - schema.sql과 migration은 포함
+backup_*.sql
+backup_*.sql.gz
+*.db
+*.sqlite
+backup/
+backups/
+database_backup/
+
+# 데이터베이스 마이그레이션 기록 (선택적)
+migrations/*.log
+
+# ===========================
+# 로그 및 임시 파일
+# ===========================
+
+# 로그 파일
+*.log
+logs/
+error_log
+access_log
+debug.log
+php_errors.log
+
+# 임시 파일
+*.tmp
+*.temp
+*.bak
+*.swp
+*.swo
+*~
+.~*
+
+# 캐시 파일
+cache/
+temp/
+tmp/
+
+# ===========================
+# 업로드 및 미디어 파일
+# ===========================
+
+# 사용자 업로드 (민감 정보 가능성)
+uploads/
+user_uploads/
+media/
+files/
+
+# 이미지 썸네일 (재생성 가능)
+thumbnails/
+thumbs/
+
+# ===========================
+# 내부 문서 (민감 정보)
+# ===========================
+
+# 내부 개발 문서 (공개 문서는 포함)
+docs/internal/
+docs/*_internal.md
+# docs/*_보안.md - 보안 가이드는 포함
+# docs/*_비공개.md - 비공개 문서만 제외
+
+# 개발 메모
+notes/
+TODO.md
+NOTES.md
+*.draft.md
+
+# ===========================
+# IDE 및 에디터 설정
+# ===========================
+
+# Visual Studio Code
+.vscode/
+*.code-workspace
+
+# PHPStorm / IntelliJ IDEA
+.idea/
+*.iml
+
+# Sublime Text
+*.sublime-project
+*.sublime-workspace
+
+# Vim
+*.vim
+.vim/
+
+# Eclipse
+.project
+.classpath
+.settings/
+
+# ===========================
+# 운영체제 파일
+# ===========================
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+*.lnk
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+.DocumentRevisions-V100
+.fseventsd
+.Spotlight-V100
+.TemporaryItems
+.Trashes
+.VolumeIcon.icns
+.com.apple.timemachine.donotpresent
+.AppleDB
+.AppleDesktop
+
+# Linux
+*~
+.directory
+.Trash-*
+
+# ===========================
+# 의존성 및 빌드
+# ===========================
+
+# Composer (PHP)
+vendor/
+composer.lock
+composer.phar
+
+# npm (JavaScript)
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+package-lock.json
+yarn.lock
+
+# 빌드 결과물
+build/
+dist/
+out/
+
+# ===========================
+# 테스트 관련
+# ===========================
+
+# 테스트 데이터 (민감할 수 있음)
+test_data/
+sample_data/
+fixtures/
+seeds/
+
+# 테스트 커버리지
+coverage/
+*.coverage
+.coverage
+htmlcov/
+
+# PHPUnit
+.phpunit.result.cache
+phpunit.xml
+
+# ===========================
+# cPanel 관련
+# ===========================
+
+# cPanel 백업
+cpmove-*.tar.gz
+backup-*.tar.gz
+
+# cPanel 임시 파일
+.cpanel/
+.cagefs/
+.cl.selector/
+
+# ===========================
+# 보안 관련
+# ===========================
+
+# SSL 인증서
+*.crt
+*.csr
+*.key
+ssl/
+
+# SSH 키
+id_rsa
+id_rsa.pub
+*.ppk
+
+# 보안 감사 로그
+security.log
+audit.log
+
+# ===========================
+# 프로젝트 특정 제외
+# ===========================
+
+# 에러 스크린샷 (문제 해결 완료 후)
+error/*.png
+error/*.jpg
+error/*.jpeg
+
+# 크론 실행 로그
+cron/logs/
+cron/*.log
+
+# 세션 파일
+sessions/
+sess_*
+
+# 캐시된 RSS 데이터
+rss_cache/
+
+# 임시 크롤링 데이터
+crawl_temp/
+
+# ===========================
+# 기타
+# ===========================
+
+# 압축 파일 (백업일 수 있음)
+*.zip
+*.tar
+*.tar.gz
+*.rar
+*.7z
+
+# 실행 파일
+*.exe
+*.dll
+*.so
+*.dylib
+
+# 자동 생성 문서
+docs/generated/
+api_docs/
+
+# 개발자 개인 설정
+.personal/
+.local/
